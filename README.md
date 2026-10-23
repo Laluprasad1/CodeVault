@@ -4,7 +4,7 @@
 
 ### Laluprasad1's DSA Progress — Auto-tracked by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafc1hmgeobkjlan)
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-September%2014%2C%202026-8b5cf6?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-October%2023%2C%202026-8b5cf6?style=flat-square)
 ![Powered by](https://img.shields.io/badge/Powered%20by-SyncLeetX-0f172a?style=flat-square&logo=google-chrome&logoColor=white)
 
 </div>
@@ -15,11 +15,11 @@
 
 <div align="center">
 
-![Total](https://img.shields.io/badge/Total%20Solved-521-3b82f6?style=for-the-badge)
+![Total](https://img.shields.io/badge/Total%20Solved-522-3b82f6?style=for-the-badge)
 &nbsp;
 ![Easy](https://img.shields.io/badge/Easy-321-22c55e?style=for-the-badge)
 &nbsp;
-![Medium](https://img.shields.io/badge/Medium-172-f59e0b?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-173-f59e0b?style=for-the-badge)
 &nbsp;
 ![Hard](https://img.shields.io/badge/Hard-28-ef4444?style=for-the-badge)
 
@@ -27,12 +27,12 @@
 
 | Difficulty | Solved | Share |
 |:---:|:---:|:---:|
-| 🟢 Easy | **321** | 62% |
-| 🟡 Medium | **172** | 33% |
+| 🟢 Easy | **321** | 61% |
+| 🟡 Medium | **173** | 33% |
 | 🔴 Hard | **28** | 5% |
-| **Total** | **521** | — |
+| **Total** | **522** | — |
 
-🔥 **Latest Solved:** `Maximum Product of Two Elements in an Array`
+🔥 **Latest Solved:** `Maximum K to Sort a Permutation`
 
 ---
 
