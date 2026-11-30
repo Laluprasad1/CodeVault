@@ -10,7 +10,7 @@ class Solution {
             reversed = reversed*10 + digit;
             x /= 10;
         }
-        if(temp == reversed) return true;
+        if(temp == reversed || temp == reversed/10) return true;
         return false;
     }
 }
