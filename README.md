@@ -8,13 +8,14 @@ Every accepted solution from LeetCode, committed automatically by [SyncLeetX](ht
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Palindrome Number](LeetCode/Easy/0009-Palindrome%20Number) | Easy | Java | Nov 30 |
 | 🟢 | [Find Numbers with Even Number of Digits](LeetCode/Easy/1295-Find%20Numbers%20with%20Even%20Number%20of%20Digits) | Easy | Java | Nov 30 |
 
 ## Sheets
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `█░░░░░░░░░░░░░░░░░░░` 7% | **29** / 406 |
+| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **31** / 406 |
 
 ## Strongest topics
 
