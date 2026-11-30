@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 522 LeetCode problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Maximize Pair Strength Using GCD](LeetCode/Easy/4010-Maximize%20Pair%20Strength%20Using%20GCD) | Easy | Java | Nov 30 |
 | 🟢 | [Palindrome Number](LeetCode/Easy/0009-Palindrome%20Number) | Easy | Java | Nov 30 |
 | 🟢 | [Find Numbers with Even Number of Digits](LeetCode/Easy/1295-Find%20Numbers%20with%20Even%20Number%20of%20Digits) | Easy | Java | Nov 30 |
 
