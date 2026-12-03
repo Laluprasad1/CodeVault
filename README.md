@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 78 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 79 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🔵 | [Factorial](GeeksForGeeks/Basic/Factorial) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🔵 | [Sum of Natural Numbers](GeeksForGeeks/Basic/Sum%20of%20Natural%20Numbers) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🔵 | [Print n to 1 Without Loop](GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🔵 | [1 to n Without Loop](GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) <sub>GFG</sub> | Basic | Java | Dec 3 |
