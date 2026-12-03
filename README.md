@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 75 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 76 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Prime Number](GeeksForGeeks/Easy/Prime%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [All Divisors of Number](GeeksForGeeks/Easy/All%20Divisors%20of%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [Maximize Pair Strength Using GCD](LeetCode/Easy/4010-Maximize%20Pair%20Strength%20Using%20GCD) | Easy | Java | Nov 30 |
 | 🟢 | [Palindrome Number](LeetCode/Easy/0009-Palindrome%20Number) | Easy | Java | Nov 30 |
@@ -17,7 +18,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **33** / 406 |
+| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **34** / 406 |
 
 ## Strongest topics
 
