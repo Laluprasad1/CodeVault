@@ -8,6 +8,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🔵 | [1 to n Without Loop](GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🟢 | [Fibonacci Number](LeetCode/Easy/0509-Fibonacci%20Number) | Easy | Java | Dec 3 |
 | 🟢 | [Prime Number](GeeksForGeeks/Easy/Prime%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [All Divisors of Number](GeeksForGeeks/Easy/All%20Divisors%20of%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
