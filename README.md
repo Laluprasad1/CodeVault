@@ -8,6 +8,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Fibonacci Number](LeetCode/Easy/0509-Fibonacci%20Number) | Easy | Java | Dec 3 |
 | 🟢 | [Prime Number](GeeksForGeeks/Easy/Prime%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [All Divisors of Number](GeeksForGeeks/Easy/All%20Divisors%20of%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [Maximize Pair Strength Using GCD](LeetCode/Easy/4010-Maximize%20Pair%20Strength%20Using%20GCD) | Easy | Java | Nov 30 |
@@ -18,7 +19,8 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **34** / 406 |
+| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 9% | **36** / 406 |
+| Apna College DP Sheet | `░░░░░░░░░░░░░░░░░░░░` 2% | **1** / 50 |
 
 ## Strongest topics
 
