@@ -35,7 +35,7 @@ java
 
 | Metric | Value |
 |--------|-------|
-| Runtime | 0.13 |
+| Runtime | 0.15 |
 
 ---
 
