@@ -2,12 +2,13 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 79 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 80 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [Reverse Array](GeeksForGeeks/Easy/Reverse%20Array) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🔵 | [Factorial](GeeksForGeeks/Basic/Factorial) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🔵 | [Sum of Natural Numbers](GeeksForGeeks/Basic/Sum%20of%20Natural%20Numbers) <sub>GFG</sub> | Basic | Java | Dec 3 |
 | 🔵 | [Print n to 1 Without Loop](GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) <sub>GFG</sub> | Basic | Java | Dec 3 |
@@ -17,13 +18,12 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 | 🟢 | [All Divisors of Number](GeeksForGeeks/Easy/All%20Divisors%20of%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [Maximize Pair Strength Using GCD](LeetCode/Easy/4010-Maximize%20Pair%20Strength%20Using%20GCD) | Easy | Java | Nov 30 |
 | 🟢 | [Palindrome Number](LeetCode/Easy/0009-Palindrome%20Number) | Easy | Java | Nov 30 |
-| 🟢 | [Find Numbers with Even Number of Digits](LeetCode/Easy/1295-Find%20Numbers%20with%20Even%20Number%20of%20Digits) | Easy | Java | Nov 30 |
 
 ## Sheets
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 10% | **39** / 406 |
+| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 10% | **40** / 406 |
 | Apna College DP Sheet | `░░░░░░░░░░░░░░░░░░░░` 2% | **1** / 50 |
 
 ## Strongest topics
