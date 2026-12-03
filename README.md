@@ -1,13 +1,14 @@
 # Laluprasad1's DSA solutions
 
-Every accepted solution from LeetCode, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
+Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="Laluprasad1 DSA progress: 1-day streak, 523 LeetCode and 75 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
 | | Problem | Difficulty | Language | Solved |
 |:-:|---|:-:|:-:|:-:|
+| 🟢 | [All Divisors of Number](GeeksForGeeks/Easy/All%20Divisors%20of%20Number) <sub>GFG</sub> | Easy | Java | Dec 3 |
 | 🟢 | [Maximize Pair Strength Using GCD](LeetCode/Easy/4010-Maximize%20Pair%20Strength%20Using%20GCD) | Easy | Java | Nov 30 |
 | 🟢 | [Palindrome Number](LeetCode/Easy/0009-Palindrome%20Number) | Easy | Java | Nov 30 |
 | 🟢 | [Find Numbers with Even Number of Digits](LeetCode/Easy/1295-Find%20Numbers%20with%20Even%20Number%20of%20Digits) | Easy | Java | Nov 30 |
@@ -16,15 +17,15 @@ Every accepted solution from LeetCode, committed automatically by [SyncLeetX](ht
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **31** / 406 |
+| Striver's A2Z Sheet | `██░░░░░░░░░░░░░░░░░░` 8% | **33** / 406 |
 
 ## Strongest topics
 
-`Array 246` `String 132` `Hash table 121` `Two pointers 50` `Graphs 49` `Trees 48`
+`Array 247` `String 132` `Hash table 121` `Two pointers 50` `Graphs 49` `Trees 48`
 
 ## Browse
 
-[LeetCode](LeetCode) &nbsp;|&nbsp; [By pattern](Patterns) &nbsp;|&nbsp; [By sheet](Sheets)
+[LeetCode](LeetCode) &nbsp;|&nbsp; [GeeksforGeeks](GeeksForGeeks) &nbsp;|&nbsp; [By pattern](Patterns) &nbsp;|&nbsp; [By sheet](Sheets)
 
 ---
 
